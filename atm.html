@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="ATM">
+        <h2>ATM MACHINE</h2>
+        <p id="balance"> Balance:1000</p>
+<button onclick="deposit()">Deposit</button>
+<button onclick="withdraw()">Withdraw</button>
+    </div>
+    
+    <script>
+        let balance =1000;
+        function deposit(){
+            let amount =parseFloat(prompt("enter a amout to deposit"));
+            if(!isNaN(amount )&& amout>0 ){
+                balance = balance+opreator;
+                alert(`${amount} login successfully `);
+                updateBalance();
+            }
+            else{
+                alert("invalid amount");
+            }
+        }
+
+        function Withdaw(){
+            let amount = parseFloat(prompt("enter a amountto withdraw"));
+            if(!isNan(amount) && amount>0){
+                if(amount <= balance){
+                    balance = balance-amount;
+                    alert(`${amount} withdraw successfully`);
+                    updateBalance();
+                }
+                else{
+                    alert("insufficient balance");
+                }
+            }
+                else{
+                    alert("invalid amount");
+                }
+            }
+        function updateBalance(){
+            console.log(`balance :${balance}`);
+        }
+    </script>
+</body>
+
+</html>
